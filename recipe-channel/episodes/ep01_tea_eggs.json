@@ -1,0 +1,95 @@
+{
+  "id": "ep01_tea_eggs",
+  "ref_theme": "밥솥 차예단 (참고 채널 140만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "ゆで卵はもう卒業！炊飯器で作る茶葉卵🥚",
+    "ko": "삶은 달걀은 이제 그만! 밥솥으로 만드는 차예단🥚",
+    "en": "Forget boiled eggs! Rice Cooker Tea Eggs🥚"
+  },
+  "description": {
+    "ja": "炊飯器におまかせで作れる、マーブル模様の茶葉卵。\n材料：卵6個、紅茶の茶葉 小さじ2、八角1個、シナモン1本、ローリエ1枚、しょうゆ大さじ3、氷砂糖10g、塩少々",
+    "ko": "밥솥에 맡기면 완성되는 마블 무늬 차예단.\n재료: 달걀 6개, 홍차 잎 2작은술, 팔각 1개, 시나몬 1개, 월계수잎 1장, 간장 3큰술, 얼음설탕 10g, 소금 약간",
+    "en": "Marbled tea eggs, made hands-off in a rice cooker.\nIngredients: 6 eggs, 2 tsp black tea leaves, 1 star anise, 1 cinnamon stick, 1 bay leaf, 3 tbsp soy sauce, 10 g rock sugar, pinch of salt"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#炊飯器レシピ",
+    "#煮卵",
+    "#卵レシピ"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "ゆで卵より断然おいしい、炊飯器で作る茶葉卵です。",
+      "ko": "삶은 달걀보다 훨씬 맛있는, 밥솥으로 만드는 차예단이에요.",
+      "en": "Way better than plain boiled eggs: tea eggs made in a rice cooker."
+    },
+    {
+      "at": null,
+      "ja": "卵をよく洗って炊飯器に入れ、かぶるくらいの水を注ぎます。",
+      "ko": "달걀을 깨끗이 씻어 밥솥에 넣고, 잠길 만큼 물을 부어요.",
+      "en": "Wash the eggs, put them in the rice cooker and add water to cover."
+    },
+    {
+      "at": null,
+      "ja": "炊飯スイッチを入れて、まずは卵に火を通します。",
+      "ko": "취사 버튼을 눌러 먼저 달걀을 익혀요.",
+      "en": "Press \"cook\" to boil the eggs first."
+    },
+    {
+      "at": null,
+      "ja": "取り出した卵は、スプーンで軽くたたいて殻にひびを入れます。",
+      "ko": "꺼낸 달걀은 숟가락으로 살살 두드려 껍질에 금을 내요.",
+      "en": "Take them out and gently tap the shells with a spoon to crack them."
+    },
+    {
+      "at": null,
+      "ja": "ひびから味がしみこんで、きれいな模様になるんです。",
+      "ko": "금 사이로 맛이 배어들어 예쁜 무늬가 생겨요.",
+      "en": "The flavor seeps through the cracks and makes a pretty pattern."
+    },
+    {
+      "at": null,
+      "ja": "卵を戻して、紅茶の茶葉、八角、シナモン、ローリエを入れます。",
+      "ko": "달걀을 다시 넣고 홍차 잎, 팔각, 시나몬, 월계수잎을 넣어요.",
+      "en": "Put the eggs back with tea leaves, star anise, cinnamon and a bay leaf."
+    },
+    {
+      "at": null,
+      "ja": "しょうゆと氷砂糖、塩をひとつまみ加えます。",
+      "ko": "간장과 얼음설탕, 소금 한 꼬집을 넣어요.",
+      "en": "Add soy sauce, rock sugar and a pinch of salt."
+    },
+    {
+      "at": null,
+      "ja": "もう一度炊飯して、終わったら保温のままひと晩置くだけ。",
+      "ko": "한 번 더 취사한 뒤, 보온 상태로 하룻밤 두면 끝.",
+      "en": "Cook once more, then leave it on \"keep warm\" overnight."
+    },
+    {
+      "at": null,
+      "ja": "殻をむくと、きれいなマーブル模様。中まで味がしみています。",
+      "ko": "껍질을 까면 예쁜 마블 무늬, 속까지 맛이 쏙 배었어요.",
+      "en": "Peel them: a beautiful marble pattern, seasoned all the way through."
+    },
+    {
+      "at": null,
+      "ja": "保存して、週末に作ってみてくださいね。",
+      "ko": "저장해 두고 주말에 꼭 만들어 보세요.",
+      "en": "Save this and try it this weekend!"
+    }
+  ]
+}

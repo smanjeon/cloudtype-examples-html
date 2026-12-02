@@ -1,0 +1,83 @@
+{
+  "id": "ep10_chestnut_peeling",
+  "ref_theme": "밤 껍질 쉽게 까기 (참고 채널 25만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "栗の皮むき、もう苦労しない！熱湯3分のコツ🌰",
+    "ko": "밤 껍질 까기, 이제 고생 끝! 끓는 물 3분의 비법🌰",
+    "en": "No More Struggling to Peel Chestnuts! The 3-Minute Trick🌰"
+  },
+  "description": {
+    "ja": "切り込みを入れて3分ゆでるだけ。熱いうちにむくのがコツです。",
+    "ko": "칼집 내고 3분 삶기만 하면 돼요. 뜨거울 때 까는 게 요령이에요.",
+    "en": "Just score and boil for 3 minutes. The trick is to peel them while they're hot."
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#栗",
+    "#料理の裏ワザ",
+    "#ライフハック"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "栗の皮むき、まだ苦労していませんか？",
+      "ko": "밤 껍질 까기, 아직도 고생하고 계신가요?",
+      "en": "Still struggling to peel chestnuts?"
+    },
+    {
+      "at": null,
+      "ja": "包丁で、栗の平らな面に一本切り込みを入れます。",
+      "ko": "칼로 밤의 평평한 면에 칼집을 한 줄 내요.",
+      "en": "Cut one slit across the flat side of each chestnut."
+    },
+    {
+      "at": null,
+      "ja": "沸騰したお湯に入れて、3分ほどゆでます。",
+      "ko": "끓는 물에 넣고 3분 정도 삶아요.",
+      "en": "Boil them for about 3 minutes."
+    },
+    {
+      "at": null,
+      "ja": "火を止めたら、熱いうちにすくい出します。",
+      "ko": "불을 끄고 뜨거울 때 건져내요.",
+      "en": "Turn off the heat and scoop them out while hot."
+    },
+    {
+      "at": null,
+      "ja": "切り込みから広げるように、皮を押してむきます。",
+      "ko": "칼집에서부터 벌리듯이 껍질을 눌러 까요.",
+      "en": "Press the shell open from the slit and peel."
+    },
+    {
+      "at": null,
+      "ja": "渋皮もいっしょに、はがれやすくなります。",
+      "ko": "속껍질도 함께 잘 벗겨져요.",
+      "en": "The inner skin comes off more easily too."
+    },
+    {
+      "at": null,
+      "ja": "冷めるとむきにくくなるので、少しずつ取り出すのがコツ。",
+      "ko": "식으면 잘 안 까지니, 조금씩 건져내는 게 요령이에요.",
+      "en": "They get harder to peel as they cool, so take out a few at a time."
+    },
+    {
+      "at": null,
+      "ja": "栗ごはんや甘露煮にどうぞ。",
+      "ko": "밤밥이나 밤조림에 활용해 보세요.",
+      "en": "Great for chestnut rice or candied chestnuts."
+    }
+  ]
+}

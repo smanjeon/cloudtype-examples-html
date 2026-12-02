@@ -1,0 +1,83 @@
+{
+  "id": "ep04_ramen_rice",
+  "ref_theme": "밥솥 라면밥 (참고 채널 260만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "袋麺のスープで炊き込みご飯！？炊飯器に入れるだけ🍚",
+    "ko": "라면 스프로 솥밥을?! 밥솥에 넣기만 하면 끝🍚",
+    "en": "Rice Cooker Rice with Ramen Seasoning?! Just Press Cook🍚"
+  },
+  "description": {
+    "ja": "洗い物が少ない、忙しい日の炊き込みご飯。\n材料：米 2合、袋麺 1袋（スープの素は半量）、にんじん 1/3本、コーン 大さじ3、ソーセージ 3本",
+    "ko": "설거지가 적은, 바쁜 날의 솥밥.\n재료: 쌀 2컵, 봉지라면 1개(스프는 절반), 당근 1/3개, 옥수수 3큰술, 소시지 3개",
+    "en": "One-pot rice for busy days.\nIngredients: 2 cups rice, 1 pack instant ramen (half the seasoning), 1/3 carrot, 3 tbsp corn, 3 sausages"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#炊飯器レシピ",
+    "#炊き込みご飯",
+    "#時短レシピ"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "袋麺のスープの素で、炊き込みご飯を作ってみました。",
+      "ko": "라면 스프로 솥밥을 만들어 봤어요.",
+      "en": "I made rice-cooker rice with instant ramen seasoning."
+    },
+    {
+      "at": null,
+      "ja": "お米を研いで、水はいつもより少しだけ少なめに。",
+      "ko": "쌀을 씻고, 물은 평소보다 살짝 적게 잡아요.",
+      "en": "Rinse the rice and use slightly less water than usual."
+    },
+    {
+      "at": null,
+      "ja": "スープの素を半分入れて、よく混ぜます。",
+      "ko": "스프를 반만 넣고 잘 섞어요.",
+      "en": "Stir in half the seasoning packet."
+    },
+    {
+      "at": null,
+      "ja": "角切りのにんじん、コーン、ソーセージをのせます。",
+      "ko": "깍둑 썬 당근, 옥수수, 소시지를 올려요.",
+      "en": "Top with diced carrots, corn and sausage."
+    },
+    {
+      "at": null,
+      "ja": "あとは炊飯スイッチを押すだけ。",
+      "ko": "이제 취사 버튼만 누르면 끝.",
+      "en": "Then just press \"cook\"."
+    },
+    {
+      "at": null,
+      "ja": "炊き上がったら、全体をさっくり混ぜます。",
+      "ko": "다 되면 전체를 가볍게 섞어요.",
+      "en": "When it's done, gently mix everything together."
+    },
+    {
+      "at": null,
+      "ja": "仕上げに砕いた麺をトッピング。カリカリ食感がたまりません。",
+      "ko": "마지막으로 부순 면을 올리면 바삭한 식감이 최고예요.",
+      "en": "Finish with crushed noodles for an irresistible crunch."
+    },
+    {
+      "at": null,
+      "ja": "洗い物も少なくて、忙しい日の救世主です。",
+      "ko": "설거지도 적고, 바쁜 날의 구세주예요.",
+      "en": "Hardly any dishes: a lifesaver on busy days."
+    }
+  ]
+}

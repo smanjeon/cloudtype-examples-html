@@ -1,0 +1,83 @@
+{
+  "id": "ep05_eggplant_egg",
+  "ref_theme": "가지 달걀 요리 (참고 채널 93만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "なすは炒めないで！卵と焼くとこうなる🍆",
+    "ko": "가지 볶지 마세요! 달걀이랑 부치면 이렇게 돼요🍆",
+    "en": "Don't Stir-Fry Eggplant! Pan-Fry It with Eggs🍆"
+  },
+  "description": {
+    "ja": "外はカリッと中はふんわり、なすの卵焼き。\n材料：なす 2本、塩 少々、卵 2個、小麦粉 大さじ2、小ねぎ 適量、油",
+    "ko": "겉은 바삭, 속은 폭신한 가지달걀전.\n재료: 가지 2개, 소금 약간, 달걀 2개, 밀가루 2큰술, 쪽파 적당량, 식용유",
+    "en": "Crispy outside, fluffy inside eggplant egg pancake.\nIngredients: 2 eggplants, pinch of salt, 2 eggs, 2 tbsp flour, scallions, oil"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#なすレシピ",
+    "#卵レシピ",
+    "#朝ごはん"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "なすは炒めないで、こうして卵と焼いてみて。",
+      "ko": "가지는 볶지 말고, 이렇게 달걀이랑 부쳐 보세요.",
+      "en": "Don't stir-fry your eggplant. Pan-fry it with eggs like this."
+    },
+    {
+      "at": null,
+      "ja": "なすを細切りにして、塩をふって5分おきます。",
+      "ko": "가지를 가늘게 채 썰어 소금을 뿌리고 5분 둬요.",
+      "en": "Cut the eggplant into thin strips, salt it and wait 5 minutes."
+    },
+    {
+      "at": null,
+      "ja": "しんなりしたら、水気を軽くしぼります。",
+      "ko": "숨이 죽으면 물기를 살짝 짜요.",
+      "en": "Once it softens, lightly squeeze out the water."
+    },
+    {
+      "at": null,
+      "ja": "卵2個、小麦粉大さじ2、刻みねぎを加えて混ぜます。",
+      "ko": "달걀 2개, 밀가루 2큰술, 송송 썬 파를 넣고 섞어요.",
+      "en": "Mix in 2 eggs, 2 tbsp flour and chopped scallions."
+    },
+    {
+      "at": null,
+      "ja": "フライパンに油をひいて、生地を丸く広げます。",
+      "ko": "팬에 기름을 두르고 반죽을 동그랗게 펼쳐요.",
+      "en": "Oil a pan and spread the batter into a round."
+    },
+    {
+      "at": null,
+      "ja": "弱めの中火で、両面をこんがり焼きます。",
+      "ko": "약간 약한 중불에서 앞뒤로 노릇하게 구워요.",
+      "en": "Cook over medium-low until golden on both sides."
+    },
+    {
+      "at": null,
+      "ja": "外はカリッと、中はふんわりやわらか。",
+      "ko": "겉은 바삭, 속은 폭신하고 부드러워요.",
+      "en": "Crispy outside, soft and fluffy inside."
+    },
+    {
+      "at": null,
+      "ja": "朝ごはんにもお弁当にもぴったりです。",
+      "ko": "아침으로도 도시락 반찬으로도 딱이에요.",
+      "en": "Perfect for breakfast or a lunch box."
+    }
+  ]
+}

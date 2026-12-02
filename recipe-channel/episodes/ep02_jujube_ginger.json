@@ -1,0 +1,89 @@
+{
+  "id": "ep02_jujube_ginger",
+  "ref_theme": "대추생강차 (참고 채널 180만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "冬の常備ドリンク、なつめと生姜のホットドリンク🍵",
+    "ko": "겨울 상비 음료, 대추생강차🍵",
+    "en": "A Winter Staple: Jujube Ginger Tea🍵"
+  },
+  "description": {
+    "ja": "瓶に作っておけば、お湯で割るだけ。\n材料：干しなつめ 15個、生姜 150g、黒糖 150g、水 100ml",
+    "ko": "병에 만들어 두면 뜨거운 물에 타기만 하면 돼요.\n재료: 말린 대추 15개, 생강 150g, 흑설탕 150g, 물 100ml",
+    "en": "Make a jar and just add hot water.\nIngredients: 15 dried jujubes, 150 g ginger, 150 g brown sugar, 100 ml water"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#ホットドリンク",
+    "#生姜",
+    "#なつめ"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "寒い日にうれしい、なつめと生姜のホットドリンクです。",
+      "ko": "추운 날 반가운 대추생강차예요.",
+      "en": "A cozy drink for cold days: jujube and ginger tea."
+    },
+    {
+      "at": null,
+      "ja": "干しなつめは種を取って、細かく刻みます。",
+      "ko": "말린 대추는 씨를 빼고 잘게 썰어요.",
+      "en": "Pit the dried jujubes and chop them finely."
+    },
+    {
+      "at": null,
+      "ja": "生姜は皮ごと薄切りにしてから、千切りにします。",
+      "ko": "생강은 껍질째 얇게 썬 뒤 채 썰어요.",
+      "en": "Thinly slice the ginger, skin on, then cut it into strips."
+    },
+    {
+      "at": null,
+      "ja": "鍋に入れて黒糖を加え、水を少し注ぎます。",
+      "ko": "냄비에 넣고 흑설탕을 더한 뒤 물을 조금 부어요.",
+      "en": "Put them in a pot with brown sugar and a splash of water."
+    },
+    {
+      "at": null,
+      "ja": "弱火で20分ほど、とろっとするまで煮詰めます。",
+      "ko": "약불에서 20분쯤, 걸쭉해질 때까지 졸여요.",
+      "en": "Simmer on low for about 20 minutes until thick and syrupy."
+    },
+    {
+      "at": null,
+      "ja": "冷めたら清潔な瓶に入れて、冷蔵庫で保存します。",
+      "ko": "식으면 깨끗한 병에 담아 냉장 보관해요.",
+      "en": "Once cool, store it in a clean jar in the fridge."
+    },
+    {
+      "at": null,
+      "ja": "飲むときは、スプーン一杯をお湯で割るだけ。",
+      "ko": "마실 때는 한 숟가락을 뜨거운 물에 타기만 하면 돼요.",
+      "en": "To serve, just stir a spoonful into hot water."
+    },
+    {
+      "at": null,
+      "ja": "やさしい甘さで、体の中からぽかぽかに。",
+      "ko": "은은하게 달콤하고, 몸속부터 따뜻해져요.",
+      "en": "Gently sweet, and it warms you up from the inside."
+    },
+    {
+      "at": null,
+      "ja": "冬の常備ドリンクに、ぜひどうぞ。",
+      "ko": "겨울 상비 음료로 꼭 만들어 두세요.",
+      "en": "Keep a jar on hand all winter."
+    }
+  ]
+}

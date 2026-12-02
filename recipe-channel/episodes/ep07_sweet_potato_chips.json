@@ -1,0 +1,83 @@
+{
+  "id": "ep07_sweet_potato_chips",
+  "ref_theme": "고구마칩 (참고 채널 56만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "ポテチを買うより、さつまいもで作ってみて🍠",
+    "ko": "감자칩 사지 말고 고구마로 만들어 보세요🍠",
+    "en": "Skip the Chips: Make Crispy Sweet Potato Chips🍠"
+  },
+  "description": {
+    "ja": "オーブンかエアフライヤーで作る、パリパリさつまいもチップス。\n材料：さつまいも 1本、油 小さじ2、塩またはシナモンシュガー",
+    "ko": "오븐이나 에어프라이어로 만드는 바삭한 고구마칩.\n재료: 고구마 1개, 식용유 2작은술, 소금 또는 시나몬 설탕",
+    "en": "Crispy sweet potato chips in the oven or air fryer.\nIngredients: 1 sweet potato, 2 tsp oil, salt or cinnamon sugar"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#さつまいもレシピ",
+    "#おやつ",
+    "#エアフライヤー"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "ポテチを買うより、さつまいもで作ってみて。",
+      "ko": "감자칩 사지 말고 고구마로 만들어 보세요.",
+      "en": "Skip the store-bought chips and make them with sweet potatoes."
+    },
+    {
+      "at": null,
+      "ja": "さつまいもを、できるだけ薄くスライスします。",
+      "ko": "고구마를 최대한 얇게 썰어요.",
+      "en": "Slice the sweet potato as thinly as you can."
+    },
+    {
+      "at": null,
+      "ja": "水に10分さらして、でんぷんを落とします。",
+      "ko": "물에 10분 담가 전분을 빼요.",
+      "en": "Soak the slices in water for 10 minutes to rinse off the starch."
+    },
+    {
+      "at": null,
+      "ja": "キッチンペーパーで、水気をしっかりふき取ります。",
+      "ko": "키친타월로 물기를 꼼꼼히 닦아요.",
+      "en": "Pat them completely dry with paper towels."
+    },
+    {
+      "at": null,
+      "ja": "油を少しからめて、重ならないように並べます。",
+      "ko": "기름을 살짝 묻혀 겹치지 않게 펼쳐요.",
+      "en": "Toss with a little oil and lay them out without overlapping."
+    },
+    {
+      "at": null,
+      "ja": "160度のオーブンかエアフライヤーで、15分ほど焼きます。",
+      "ko": "160도 오븐이나 에어프라이어에서 15분쯤 구워요.",
+      "en": "Bake at 160°C (320°F) in an oven or air fryer for about 15 minutes."
+    },
+    {
+      "at": null,
+      "ja": "冷めるとさらにパリッとします。",
+      "ko": "식으면 더 바삭해져요.",
+      "en": "They get even crispier as they cool."
+    },
+    {
+      "at": null,
+      "ja": "塩でも、シナモンシュガーでも。手が止まりません。",
+      "ko": "소금도, 시나몬 설탕도 좋아요. 멈출 수가 없어요.",
+      "en": "Salt or cinnamon sugar: you won't be able to stop."
+    }
+  ]
+}

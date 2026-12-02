@@ -1,0 +1,83 @@
+{
+  "id": "ep06_pear_radish_soup",
+  "ref_theme": "배무 수프 (참고 채널 94만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "乾燥する季節に、梨と大根のやさしいスープ🍐",
+    "ko": "건조한 계절엔 배무 수프🍐",
+    "en": "For the Dry Season: Gentle Pear and Radish Soup🍐"
+  },
+  "description": {
+    "ja": "大根の辛みが消えて、ほんのり甘いスープに。\n材料：大根 200g、梨 1個、氷砂糖 15g、クコの実 少々、水 600ml",
+    "ko": "무의 매운맛은 사라지고 은은하게 달콤한 수프.\n재료: 무 200g, 배 1개, 얼음설탕 15g, 구기자 약간, 물 600ml",
+    "en": "The radish loses its bite and turns lightly sweet.\nIngredients: 200 g daikon, 1 pear, 15 g rock sugar, a few goji berries, 600 ml water"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#スープ",
+    "#大根レシピ",
+    "#梨"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "乾燥する季節に飲みたい、梨と大根のやさしいスープです。",
+      "ko": "건조한 계절에 마시고 싶은 배무 수프예요.",
+      "en": "A gentle pear and radish soup for the dry season."
+    },
+    {
+      "at": null,
+      "ja": "大根は皮をむいて、薄いいちょう切りにします。",
+      "ko": "무는 껍질을 벗겨 얇게 은행잎 모양으로 썰어요.",
+      "en": "Peel the daikon and slice it thinly into quarter-rounds."
+    },
+    {
+      "at": null,
+      "ja": "梨は芯を取って、ひと口大に切ります。",
+      "ko": "배는 심을 빼고 한입 크기로 썰어요.",
+      "en": "Core the pear and cut it into bite-size pieces."
+    },
+    {
+      "at": null,
+      "ja": "鍋に水と一緒に入れ、氷砂糖を少し加えます。",
+      "ko": "냄비에 물과 함께 넣고 얼음설탕을 조금 넣어요.",
+      "en": "Add them to a pot with water and a little rock sugar."
+    },
+    {
+      "at": null,
+      "ja": "沸騰したら弱火にして、15分ほど煮ます。",
+      "ko": "끓어오르면 약불로 줄여 15분 정도 끓여요.",
+      "en": "Bring to a boil, then simmer on low for about 15 minutes."
+    },
+    {
+      "at": null,
+      "ja": "最後にクコの実を散らして、ひと煮立ち。",
+      "ko": "마지막에 구기자를 넣고 한소끔 더 끓여요.",
+      "en": "Finally, add goji berries and simmer briefly."
+    },
+    {
+      "at": null,
+      "ja": "大根の辛みが消えて、ほんのり甘いスープに。",
+      "ko": "무의 매운맛은 사라지고 은은하게 달콤해져요.",
+      "en": "The radish loses its bite and the soup turns lightly sweet."
+    },
+    {
+      "at": null,
+      "ja": "あたたかいままでも、冷やしてもおいしいですよ。",
+      "ko": "따뜻하게도, 차갑게 식혀도 맛있어요.",
+      "en": "Delicious warm or chilled."
+    }
+  ]
+}

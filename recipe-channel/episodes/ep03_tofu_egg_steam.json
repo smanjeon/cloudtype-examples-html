@@ -1,0 +1,89 @@
+{
+  "id": "ep03_tofu_egg_steam",
+  "ref_theme": "두부달걀찜 (참고 채널 270만 회)",
+  "source": {
+    "type": "own",
+    "creator": "",
+    "platform": "",
+    "url": "",
+    "license_ref": ""
+  },
+  "title": {
+    "ja": "ぷるぷる食感！豆腐と卵のふわふわ蒸し🥢",
+    "ko": "탱글탱글! 두부달걀찜🥢",
+    "en": "So Wobbly! Steamed Tofu and Eggs🥢"
+  },
+  "description": {
+    "ja": "材料3つで作れる、なめらか蒸し料理。\n材料：絹ごし豆腐 1丁、卵 2個、ぬるま湯（卵の1.5倍）、しょうゆ・ごま油・小ねぎ 各適量",
+    "ko": "재료 3가지로 만드는 부드러운 찜 요리.\n재료: 연두부 1모, 달걀 2개, 미지근한 물(달걀의 1.5배), 간장·참기름·쪽파 적당량",
+    "en": "A silky steamed dish with just 3 main ingredients.\nIngredients: 1 block soft tofu, 2 eggs, lukewarm water (1.5x the eggs), soy sauce, sesame oil, scallions"
+  },
+  "hashtags": [
+    "#shorts",
+    "#レシピ",
+    "#簡単レシピ",
+    "#おうちごはん",
+    "#料理",
+    "#레시피",
+    "#recipe",
+    "#豆腐レシピ",
+    "#蒸し料理",
+    "#卵レシピ"
+  ],
+  "lines": [
+    {
+      "at": null,
+      "ja": "つるんとなめらか、豆腐と卵のふわふわ蒸しです。",
+      "ko": "매끈하고 부드러운 두부달걀찜이에요.",
+      "en": "Silky smooth steamed tofu and eggs."
+    },
+    {
+      "at": null,
+      "ja": "絹ごし豆腐を薄く切って、お皿に並べます。",
+      "ko": "연두부를 얇게 썰어 접시에 펼쳐 담아요.",
+      "en": "Slice soft tofu thinly and spread it on a plate."
+    },
+    {
+      "at": null,
+      "ja": "卵2個に、卵の1.5倍のぬるま湯を加えてよく混ぜます。",
+      "ko": "달걀 2개에 달걀의 1.5배만큼 미지근한 물을 넣고 잘 섞어요.",
+      "en": "Beat 2 eggs with 1.5 times as much lukewarm water."
+    },
+    {
+      "at": null,
+      "ja": "こし器でこすと、仕上がりがなめらかになります。",
+      "ko": "체에 거르면 훨씬 매끄럽게 완성돼요.",
+      "en": "Strain the mixture for a smoother finish."
+    },
+    {
+      "at": null,
+      "ja": "豆腐の上から、卵液をそっと流し入れます。",
+      "ko": "두부 위로 달걀물을 살살 부어요.",
+      "en": "Gently pour the egg over the tofu."
+    },
+    {
+      "at": null,
+      "ja": "ラップをかけて、蒸し器で10分ほど蒸します。",
+      "ko": "랩을 씌우고 찜기에서 10분 정도 쪄요.",
+      "en": "Cover with plastic wrap and steam for about 10 minutes."
+    },
+    {
+      "at": null,
+      "ja": "しょうゆ、ごま油、刻みねぎをかければ完成。",
+      "ko": "간장, 참기름, 송송 썬 파를 올리면 완성.",
+      "en": "Top with soy sauce, sesame oil and chopped scallions."
+    },
+    {
+      "at": null,
+      "ja": "スプーンですくうと、ぷるぷるです。",
+      "ko": "숟가락으로 뜨면 탱글탱글해요.",
+      "en": "Look how it wobbles on the spoon."
+    },
+    {
+      "at": null,
+      "ja": "子どもからお年寄りまで喜ばれる一品ですよ。",
+      "ko": "아이부터 어르신까지 모두 좋아하는 반찬이에요.",
+      "en": "A dish loved by kids and grandparents alike."
+    }
+  ]
+}
