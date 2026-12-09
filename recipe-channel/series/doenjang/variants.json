@@ -1,0 +1,305 @@
+{
+  "dish": {
+    "ko": "된장찌개",
+    "ja": "テンジャンチゲ",
+    "en": "Doenjang Jjigae"
+  },
+  "must_have_regex": "된장\\s?(찌[개게]|짜글이)",
+  "variants": [
+    {
+      "key": "chadol",
+      "ko": "차돌박이 된장찌개",
+      "ja": "チャドルバギのテンジャンチゲ",
+      "en": "Thin-Sliced Brisket Doenjang Jjigae",
+      "keywords": [
+        "차돌"
+      ],
+      "queries": [
+        "차돌박이 된장찌개",
+        "차돌 된장찌개"
+      ],
+      "short": {
+        "ko": "차돌박이",
+        "ja": "チャドルバギ",
+        "en": "Thin-Sliced Brisket"
+      }
+    },
+    {
+      "key": "yangji",
+      "ko": "양지 된장찌개",
+      "ja": "牛ブリスケットのテンジャンチゲ",
+      "en": "Beef Brisket Doenjang Jjigae",
+      "keywords": [
+        "양지"
+      ],
+      "queries": [
+        "양지 된장찌개"
+      ],
+      "short": {
+        "ko": "양지",
+        "ja": "牛ブリスケット",
+        "en": "Beef Brisket"
+      }
+    },
+    {
+      "key": "galbisal",
+      "ko": "갈비살 된장찌개",
+      "ja": "カルビテンジャンチゲ",
+      "en": "Rib Meat Doenjang Jjigae",
+      "keywords": [
+        "갈비살"
+      ],
+      "queries": [
+        "갈비살 된장찌개"
+      ],
+      "short": {
+        "ko": "갈비살",
+        "ja": "カルビ",
+        "en": "Rib Meat"
+      }
+    },
+    {
+      "key": "beef",
+      "ko": "소고기 된장찌개",
+      "ja": "牛肉テンジャンチゲ",
+      "en": "Beef Doenjang Jjigae",
+      "keywords": [
+        "소고기",
+        "쇠고기",
+        "한우",
+        "우삼겹"
+      ],
+      "queries": [
+        "소고기 된장찌개",
+        "우삼겹 된장찌개"
+      ],
+      "short": {
+        "ko": "소고기",
+        "ja": "牛肉",
+        "en": "Beef"
+      }
+    },
+    {
+      "key": "pork_shoulder",
+      "ko": "돼지 앞다리살 된장찌개",
+      "ja": "豚肩肉テンジャンチゲ",
+      "en": "Pork Shoulder Doenjang Jjigae",
+      "keywords": [
+        "앞다리"
+      ],
+      "queries": [
+        "앞다리살 된장찌개"
+      ],
+      "short": {
+        "ko": "돼지 앞다리살",
+        "ja": "豚肩肉",
+        "en": "Pork Shoulder"
+      }
+    },
+    {
+      "key": "pork",
+      "ko": "돼지고기 된장찌개",
+      "ja": "豚肉テンジャンチゲ",
+      "en": "Pork Doenjang Jjigae",
+      "keywords": [
+        "돼지",
+        "한돈",
+        "삼겹",
+        "목살",
+        "고깃집"
+      ],
+      "queries": [
+        "돼지고기 된장찌개",
+        "고깃집 된장찌개",
+        "삼겹살 된장찌개"
+      ],
+      "short": {
+        "ko": "돼지고기",
+        "ja": "豚肉",
+        "en": "Pork"
+      }
+    },
+    {
+      "key": "mackerel",
+      "ko": "고등어 된장찌개",
+      "ja": "サバのテンジャンチゲ",
+      "en": "Mackerel Doenjang Jjigae",
+      "keywords": [
+        "고등어"
+      ],
+      "queries": [
+        "고등어 된장찌개"
+      ],
+      "short": {
+        "ko": "고등어",
+        "ja": "サバ",
+        "en": "Mackerel"
+      }
+    },
+    {
+      "key": "tuna",
+      "ko": "참치 된장찌개",
+      "ja": "ツナのテンジャンチゲ",
+      "en": "Tuna Doenjang Jjigae",
+      "keywords": [
+        "참치"
+      ],
+      "queries": [
+        "참치 된장찌개"
+      ],
+      "short": {
+        "ko": "참치",
+        "ja": "ツナ",
+        "en": "Tuna"
+      }
+    },
+    {
+      "key": "clam",
+      "ko": "조개 된장찌개",
+      "ja": "アサリのテンジャンチゲ",
+      "en": "Clam Doenjang Jjigae",
+      "keywords": [
+        "바지락",
+        "조개",
+        "모시조개",
+        "홍합",
+        "꼬막"
+      ],
+      "queries": [
+        "바지락 된장찌개",
+        "조개 된장찌개"
+      ],
+      "short": {
+        "ko": "조개",
+        "ja": "アサリ",
+        "en": "Clam"
+      }
+    },
+    {
+      "key": "crab",
+      "ko": "꽃게 된장찌개",
+      "ja": "ワタリガニのテンジャンチゲ",
+      "en": "Blue Crab Doenjang Jjigae",
+      "keywords": [
+        "꽃게",
+        "게된장"
+      ],
+      "queries": [
+        "꽃게 된장찌개"
+      ],
+      "short": {
+        "ko": "꽃게",
+        "ja": "ワタリガニ",
+        "en": "Blue Crab"
+      }
+    },
+    {
+      "key": "seafood",
+      "ko": "해물 된장찌개",
+      "ja": "海鮮テンジャンチゲ",
+      "en": "Seafood Doenjang Jjigae",
+      "keywords": [
+        "해물",
+        "새우",
+        "오징어",
+        "우렁"
+      ],
+      "queries": [
+        "해물 된장찌개",
+        "우렁 된장찌개"
+      ],
+      "short": {
+        "ko": "해물",
+        "ja": "海鮮",
+        "en": "Seafood"
+      }
+    },
+    {
+      "key": "naengi",
+      "ko": "냉이·달래 된장찌개",
+      "ja": "春の山菜テンジャンチゲ",
+      "en": "Spring Greens Doenjang Jjigae",
+      "keywords": [
+        "냉이",
+        "달래"
+      ],
+      "queries": [
+        "냉이 된장찌개",
+        "달래 된장찌개"
+      ],
+      "short": {
+        "ko": "냉이·달래",
+        "ja": "春の山菜",
+        "en": "Spring Greens"
+      }
+    },
+    {
+      "key": "zucchini",
+      "ko": "애호박·감자 된장찌개",
+      "ja": "ズッキーニのテンジャンチゲ",
+      "en": "Zucchini Doenjang Jjigae",
+      "keywords": [
+        "애호박",
+        "호박",
+        "감자"
+      ],
+      "queries": [
+        "애호박 된장찌개"
+      ],
+      "short": {
+        "ko": "애호박·감자",
+        "ja": "ズッキーニ＆じゃがいも",
+        "en": "Zucchini & Potato"
+      }
+    },
+    {
+      "key": "tofu",
+      "ko": "두부 된장찌개 (기본)",
+      "ja": "豆腐テンジャンチゲ（基本）",
+      "en": "Classic Tofu Doenjang Jjigae",
+      "keywords": [],
+      "queries": [
+        "두부 된장찌개",
+        "된장찌개 끓이는법",
+        "된장찌개 레시피"
+      ],
+      "short": {
+        "ko": "두부",
+        "ja": "豆腐",
+        "en": "Tofu"
+      }
+    }
+  ],
+  "_note": "분류는 제목에서 \"된장\" 바로 앞 단어 묶음(쉼표·+·/·| 등 구분자 전까지)을 보고, 위에서부터 먼저 맞는 키워드로 결정합니다. 맞는 키워드가 없으면 마지막의 tofu(기본)입니다.",
+  "series": {
+    "playlist": {
+      "ja": "テンジャンチゲ比べ｜具材別レシピ比較",
+      "ko": "된장찌개 비교 | 재료별 레시피 모음",
+      "en": "Doenjang Jjigae Compared | Recipes by Main Ingredient"
+    },
+    "playlist_description": {
+      "ja": "韓国の家庭料理テンジャンチゲを、具材ごとに複数のレシピで比べるシリーズです。だし、味噌の溶き方、具材を入れる順番の違いを分割画面でチェック！",
+      "ko": "한국 가정식 된장찌개를 주재료별로 여러 레시피와 비교하는 시리즈입니다. 육수, 된장 푸는 법, 재료 넣는 순서의 차이를 분할 화면으로 확인하세요!",
+      "en": "A series comparing several doenjang jjigae recipes for each main ingredient. See the differences in broth, how the paste goes in, and the order of ingredients side by side."
+    },
+    "title": {
+      "ja": "テンジャンチゲ{n}つのレシピ比較｜{short_ja}編",
+      "ko": "된장찌개 {n}가지 레시피 비교 | {short_ko} 편",
+      "en": "Doenjang Jjigae: {n} Recipes Compared | {short_en}"
+    },
+    "description": {
+      "ja": "同じ{short_ja}のテンジャンチゲを{n}つのレシピで比べました。だし・味噌の溶き方・具材を入れる順番の違いをチェック！\n▶ シリーズ再生リスト「テンジャンチゲ比べ」",
+      "ko": "같은 {short_ko} 된장찌개를 {n}가지 레시피로 비교했어요. 육수, 된장 푸는 법, 재료 넣는 순서의 차이를 확인해 보세요!\n▶ 시리즈 재생목록 「된장찌개 비교」",
+      "en": "We compared {n} recipes for {short_en} doenjang jjigae: the broth, how the paste goes in, and the order of ingredients.\n▶ Series playlist: \"Doenjang Jjigae Compared\""
+    },
+    "hashtags": [
+      "#shorts",
+      "#テンジャンチゲ",
+      "#韓国料理",
+      "#レシピ比較",
+      "#된장찌개",
+      "#doenjangjjigae",
+      "#koreanfood"
+    ]
+  }
+}

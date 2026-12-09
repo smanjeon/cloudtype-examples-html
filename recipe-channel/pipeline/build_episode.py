@@ -115,7 +115,7 @@ def write_srt(path, timeline, lang):
     Path(path).write_text("\n".join(blocks), encoding="utf-8")
 
 
-EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]")
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u2604\u2607-\u27BF\uFE0F\u200D]")  # ★☆는 유지
 
 
 def ass_escape(s):

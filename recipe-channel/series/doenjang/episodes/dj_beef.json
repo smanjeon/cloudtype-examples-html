@@ -1,0 +1,295 @@
+{
+  "id": "dj_beef",
+  "variant": "beef",
+  "playlist": "テンジャンチゲ比べ｜具材別レシピ比較 / 된장찌개 비교 | 재료별 레시피 모음 / Doenjang Jjigae Compared | Recipes by Main Ingredient",
+  "title": {
+    "ja": "テンジャンチゲ3つのレシピ比較｜牛肉編",
+    "ko": "된장찌개 3가지 레시피 비교 | 소고기 편",
+    "en": "Doenjang Jjigae: 3 Recipes Compared | Beef"
+  },
+  "description": {
+    "ja": "同じ牛肉のテンジャンチゲを3つのレシピで比べました。だし・味噌の溶き方・具材を入れる順番の違いをチェック！\n▶ シリーズ再生リスト「テンジャンチゲ比べ」",
+    "ko": "같은 소고기 된장찌개를 3가지 레시피로 비교했어요. 육수, 된장 푸는 법, 재료 넣는 순서의 차이를 확인해 보세요!\n▶ 시리즈 재생목록 「된장찌개 비교」",
+    "en": "We compared 3 recipes for Beef doenjang jjigae: the broth, how the paste goes in, and the order of ingredients.\n▶ Series playlist: \"Doenjang Jjigae Compared\""
+  },
+  "hashtags": [
+    "#shorts",
+    "#テンジャンチゲ",
+    "#韓国料理",
+    "#レシピ比較",
+    "#된장찌개",
+    "#doenjangjjigae",
+    "#koreanfood"
+  ],
+  "sources": {
+    "A": {
+      "youtube_id": "OekuG5c9JYo",
+      "title": "엄마 오늘 뭐해먹게? 소고기 된장 찌개/아들아 주는대로 먹자",
+      "channel": "자식3끼",
+      "license": "CC BY 3.0",
+      "license_checked": "CC(검색 필터)",
+      "file": "footage/beef/OekuG5c9JYo.mp4"
+    },
+    "B": {
+      "youtube_id": "qaxCS0ffjZs",
+      "title": "#우삼겹 된장찌개",
+      "channel": "밥력남",
+      "license": "CC BY 3.0",
+      "license_checked": "CC(검색 필터)",
+      "file": "footage/beef/qaxCS0ffjZs.mp4"
+    },
+    "C": {
+      "youtube_id": "yPK7xwwC9xg",
+      "title": "💓박지혜순대국 해물된장찌개,우삼겹된장찌개 만들기 조리방법 조리법💓 (엄마가 해준 그맛!)",
+      "channel": "박지혜순대국&소머리국밥",
+      "license": "CC BY 3.0",
+      "license_checked": "CC(검색 필터)",
+      "file": "footage/beef/yPK7xwwC9xg.mp4"
+    }
+  },
+  "segments": [
+    {
+      "type": "split",
+      "heading": {
+        "ko": "완성 비교",
+        "en": "Finished dishes",
+        "ja": "完成比較"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "同じ牛肉のテンジャンチゲでも、作り方は人それぞれ。3つのレシピを比べてみました。",
+          "ko": "같은 소고기 된장찌개라도 만드는 법은 제각각. 3가지 레시피를 비교해 봤어요.",
+          "en": "Same beef doenjang jjigae, different methods. We compared 3 recipes."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "1. 육수",
+        "en": "1. Broth",
+        "ja": "1. だし"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)",
+          "ko": "TODO: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)",
+          "en": "TODO: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "2. 된장 풀기",
+        "en": "2. Adding the paste",
+        "ja": "2. 味噌を溶く"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 된장 양·넣는 시점·고추장 추가 여부 차이",
+          "ko": "TODO: 된장 양·넣는 시점·고추장 추가 여부 차이",
+          "en": "TODO: 된장 양·넣는 시점·고추장 추가 여부 차이"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "3. 소고기 넣기",
+        "en": "3. Adding the beef",
+        "ja": "3. 牛肉を入れる"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이",
+          "ko": "TODO: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이",
+          "en": "TODO: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "heading": {
+        "ko": "이 레시피만의 포인트",
+        "en": "One clever trick",
+        "ja": "ここがポイント"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 한 레시피만의 독특한 비법 하나 (src를 해당 레시피로 바꾸세요)",
+          "ko": "TODO: 한 레시피만의 독특한 비법 하나 (src를 해당 레시피로 바꾸세요)",
+          "en": "TODO: 한 레시피만의 독특한 비법 하나 (src를 해당 레시피로 바꾸세요)"
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "heading": {
+        "ko": "한눈에 비교",
+        "en": "At a glance",
+        "ja": "比較まとめ"
+      },
+      "table": {
+        "cols": [
+          "",
+          "A",
+          "B",
+          "C"
+        ],
+        "rows": [
+          [
+            {
+              "ko": "육수",
+              "en": "Broth"
+            },
+            "TODO",
+            "TODO",
+            "TODO"
+          ],
+          [
+            {
+              "ko": "된장",
+              "en": "Paste"
+            },
+            "TODO",
+            "TODO",
+            "TODO"
+          ],
+          [
+            {
+              "ko": "시간",
+              "en": "Time"
+            },
+            "TODO",
+            "TODO",
+            "TODO"
+          ],
+          [
+            {
+              "ko": "특징",
+              "en": "Point"
+            },
+            "TODO",
+            "TODO",
+            "TODO"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지",
+          "ko": "TODO: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지",
+          "en": "TODO: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "어떤 걸 만들어 볼까요?",
+        "en": "Which one will you make?",
+        "ja": "どれを作る？"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "あなたならどれを作りますか？コメントで教えてください。",
+          "ko": "여러분은 어떤 레시피로 만들어 볼래요? 댓글로 알려 주세요.",
+          "en": "Which one would you make? Tell us in the comments."
+        }
+      ]
+    }
+  ]
+}

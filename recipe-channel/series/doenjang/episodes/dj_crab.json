@@ -1,0 +1,257 @@
+{
+  "id": "dj_crab",
+  "variant": "crab",
+  "playlist": "テンジャンチゲ比べ｜具材別レシピ比較 / 된장찌개 비교 | 재료별 레시피 모음 / Doenjang Jjigae Compared | Recipes by Main Ingredient",
+  "title": {
+    "ja": "テンジャンチゲ2つのレシピ比較｜ワタリガニ編",
+    "ko": "된장찌개 2가지 레시피 비교 | 꽃게 편",
+    "en": "Doenjang Jjigae: 2 Recipes Compared | Blue Crab"
+  },
+  "description": {
+    "ja": "同じワタリガニのテンジャンチゲを2つのレシピで比べました。だし・味噌の溶き方・具材を入れる順番の違いをチェック！\n▶ シリーズ再生リスト「テンジャンチゲ比べ」",
+    "ko": "같은 꽃게 된장찌개를 2가지 레시피로 비교했어요. 육수, 된장 푸는 법, 재료 넣는 순서의 차이를 확인해 보세요!\n▶ 시리즈 재생목록 「된장찌개 비교」",
+    "en": "We compared 2 recipes for Blue Crab doenjang jjigae: the broth, how the paste goes in, and the order of ingredients.\n▶ Series playlist: \"Doenjang Jjigae Compared\""
+  },
+  "hashtags": [
+    "#shorts",
+    "#テンジャンチゲ",
+    "#韓国料理",
+    "#レシピ比較",
+    "#된장찌개",
+    "#doenjangjjigae",
+    "#koreanfood"
+  ],
+  "sources": {
+    "A": {
+      "youtube_id": "KiZzg7zPn6E",
+      "title": "꽃게 된장찌게 백반 | 브로콜리 베이컨 볶음 | Crab Soybean Paste Stew | Doenjang Stew | Vegen Stew",
+      "channel": "나의 멈춤 버튼 | The Pause",
+      "license": "CC BY 3.0",
+      "license_checked": "CC(검색 필터)",
+      "file": "footage/crab/KiZzg7zPn6E.mp4"
+    },
+    "B": {
+      "youtube_id": "zwbS5gkQOf4",
+      "title": "MAMA FOOD 엄마표! 자다가도 벌떡 일어나게 만드는 양념꽃게장과 꽃게 된장찌개~~!@sungodcross(비법공개는 라이브에~~)",
+      "channel": "썬갓크로스 (sungodcross)",
+      "license": "CC BY 3.0",
+      "license_checked": "CC(검색 필터)",
+      "file": "footage/crab/zwbS5gkQOf4.mp4"
+    }
+  },
+  "segments": [
+    {
+      "type": "split",
+      "heading": {
+        "ko": "완성 비교",
+        "en": "Finished dishes",
+        "ja": "完成比較"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "同じワタリガニのテンジャンチゲでも、作り方は人それぞれ。2つのレシピを比べてみました。",
+          "ko": "같은 꽃게 된장찌개라도 만드는 법은 제각각. 2가지 레시피를 비교해 봤어요.",
+          "en": "Same blue crab doenjang jjigae, different methods. We compared 2 recipes."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "1. 육수",
+        "en": "1. Broth",
+        "ja": "1. だし"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)",
+          "ko": "TODO: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)",
+          "en": "TODO: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "2. 된장 풀기",
+        "en": "2. Adding the paste",
+        "ja": "2. 味噌を溶く"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 된장 양·넣는 시점·고추장 추가 여부 차이",
+          "ko": "TODO: 된장 양·넣는 시점·고추장 추가 여부 차이",
+          "en": "TODO: 된장 양·넣는 시점·고추장 추가 여부 차이"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "3. 꽃게 넣기",
+        "en": "3. Adding the blue crab",
+        "ja": "3. ワタリガニを入れる"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이",
+          "ko": "TODO: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이",
+          "en": "TODO: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이"
+        }
+      ]
+    },
+    {
+      "type": "single",
+      "heading": {
+        "ko": "이 레시피만의 포인트",
+        "en": "One clever trick",
+        "ja": "ここがポイント"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.0
+        }
+      ],
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 한 레시피만의 독특한 비법 하나 (src를 해당 레시피로 바꾸세요)",
+          "ko": "TODO: 한 레시피만의 독특한 비법 하나 (src를 해당 레시피로 바꾸세요)",
+          "en": "TODO: 한 레시피만의 독특한 비법 하나 (src를 해당 레시피로 바꾸세요)"
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "heading": {
+        "ko": "한눈에 비교",
+        "en": "At a glance",
+        "ja": "比較まとめ"
+      },
+      "table": {
+        "cols": [
+          "",
+          "A",
+          "B"
+        ],
+        "rows": [
+          [
+            {
+              "ko": "육수",
+              "en": "Broth"
+            },
+            "TODO",
+            "TODO"
+          ],
+          [
+            {
+              "ko": "된장",
+              "en": "Paste"
+            },
+            "TODO",
+            "TODO"
+          ],
+          [
+            {
+              "ko": "시간",
+              "en": "Time"
+            },
+            "TODO",
+            "TODO"
+          ],
+          [
+            {
+              "ko": "특징",
+              "en": "Point"
+            },
+            "TODO",
+            "TODO"
+          ]
+        ]
+      },
+      "lines": [
+        {
+          "ja": "TODO（日本語）: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지",
+          "ko": "TODO: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지",
+          "en": "TODO: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "어떤 걸 만들어 볼까요?",
+        "en": "Which one will you make?",
+        "ja": "どれを作る？"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "ja": "あなたならどれを作りますか？コメントで教えてください。",
+          "ko": "여러분은 어떤 레시피로 만들어 볼래요? 댓글로 알려 주세요.",
+          "en": "Which one would you make? Tell us in the comments."
+        }
+      ]
+    }
+  ]
+}
