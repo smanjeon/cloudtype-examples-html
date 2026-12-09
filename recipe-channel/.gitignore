@@ -2,3 +2,4 @@ out/
 footage/
 licenses/
 music/
+__pycache__/
