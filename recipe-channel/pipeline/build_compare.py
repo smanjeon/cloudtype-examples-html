@@ -11,6 +11,10 @@ segments[].type:
   split  : panels 2~4개를 분할 화면으로 동시에 재생 (같은 단계 비교)
   single : panel 1개 (특정 레시피만의 특징 설명)
   card   : 비교표 화면 (table.cols / table.rows)
+lines[].focus (분할 화면 집중 표시):
+  "A" 또는 ["A","B"] : 그 대사 동안 지정한 패널만 컬러 + 노란 테두리, 나머지 패널은 흑백
+  생략 또는 "all"   : 모든 패널 컬러 (함께 비교하는 장면)
+  한 편에 최소 1번은 2개 이상을 컬러로 함께 보여 주는 장면(2초 이상)이 있어야 렌더링됩니다.
 원본 영상의 소리는 넣지 않습니다(원본 속 배경음악 권리 문제). 필요하면 --bgm으로 직접 확보한 음악을 넣으세요.
 """
 import argparse
@@ -25,7 +29,7 @@ from build_episode import (DEFAULT_VOICE, ENGINES, FPS, H, W, ass_escape, durati
 
 REGION = (250, 1400)  # 분할 화면 영역 (위쪽 제목 바와 아래쪽 자막 사이)
 GAP = 14
-PANEL_COLORS = ["0x7a4b2a", "0x2a5a7a", "0x4a7a2a", "0x6a2a7a"]
+PANEL_COLORS = ["0x7a4b2a", "0x2a5a7a", "0x4a7a2a", "0x6a2a7a", "0x7a2a3a", "0x2a7a6a"]
 LICENSE_TEXT = {
     "cc": {"ja": "出典（CC BY 3.0）", "ko": "출처 (CC BY 3.0)", "en": "Sources (CC BY 3.0)"},
     "changes": {
@@ -90,7 +94,41 @@ def todo_check(ep):
     return bad
 
 
-def render_segment(seg, idx, dur, ep, a, work):
+def focus_of(ln):
+    """대사의 focus → 컬러로 둘 패널 키 집합. None이면 전체 컬러."""
+    f = ln.get("focus")
+    if f in (None, "", "all"):
+        return None
+    return {f} if isinstance(f, str) else set(f)
+
+
+def focus_intervals(items, dur):
+    """대사별 집중 구간: 각 대사 시작부터 다음 대사 시작까지 (첫 대사는 0초부터, 마지막은 구간 끝까지)."""
+    out = []
+    for k, (r0, _d, _w, ln) in enumerate(items):
+        s0 = 0.0 if k == 0 else r0
+        s1 = items[k + 1][0] if k + 1 < len(items) else dur
+        out.append((s0, s1, focus_of(ln)))
+    return out or [(0.0, dur, None)]
+
+
+def check_focus(seg_plan):
+    """패널 키 검증 + '2개 이상 함께 컬러' 장면이 2초 이상 있는지 확인."""
+    ok_scene = False
+    for i, (seg, _t, _dur, iv) in enumerate(seg_plan):
+        keys = {p["src"] for p in seg.get("panels", [])}
+        for s0, s1, f in iv:
+            if f and not f <= keys:
+                raise SystemExit(f"segments[{i}]: focus {sorted(f - keys)}가 이 구간의 패널에 없습니다 (패널: {sorted(keys)})")
+            colored = keys if f is None else f & keys
+            if seg["type"] == "split" and len(keys) >= 2 and len(colored) >= 2 and s1 - s0 >= 2.0:
+                ok_scene = True
+    if not ok_scene:
+        raise SystemExit("두 레시피 이상을 함께 컬러로 비교하는 장면이 없습니다.\n"
+                         "  split 구간에 focus를 생략(또는 \"all\")한 대사를 넣어 2초 이상 함께 보여 주세요.")
+
+
+def render_segment(seg, idx, dur, ep, a, work, intervals):
     out = work / f"seg_{idx:02d}.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi",
            "-i", f"color=c=0x1c1a18:s={W}x{H}:r={FPS}:d={dur:.3f}"]
@@ -117,8 +155,15 @@ def render_segment(seg, idx, dur, ep, a, work):
                   f"boxblur=15,eq=brightness=-0.12[bb{j}];"
                   f"[f{j}]scale={cw}:{ch}:force_original_aspect_ratio=decrease,scale=trunc(iw/2)*2:trunc(ih/2)*2[ff{j}];"
                   f"[bb{j}][ff{j}]overlay=(W-w)/2:(H-h)/2,setsar=1,"
-                  f"tpad=stop_mode=clone:stop_duration={dur:.3f}[c{j}];"
-                  f"[{last}][c{j}]overlay={x}:{y}:eof_action=repeat[o{j}]")
+                  f"tpad=stop_mode=clone:stop_duration={dur:.3f}[c{j}]")
+        gray = [(s0, s1) for s0, s1, f in intervals if f is not None and p["src"] not in f] if len(panels) > 1 else []
+        if gray:  # 내레이션 대상이 아닌 동안 흑백으로 덮기
+            expr = "+".join(f"gte(t,{s0:.3f})*lt(t,{s1:.3f})" for s0, s1 in gray)
+            fc.append(f"[c{j}]split[cc{j}][cg{j}];[cg{j}]hue=s=0,eq=brightness=-0.06[g{j}];"
+                      f"[{last}][cc{j}]overlay={x}:{y}:eof_action=repeat[oc{j}];"
+                      f"[oc{j}][g{j}]overlay={x}:{y}:eof_action=repeat:enable='{expr}'[o{j}]")
+        else:
+            fc.append(f"[{last}][c{j}]overlay={x}:{y}:eof_action=repeat[o{j}]")
         last = f"o{j}"
     fc.append(f"[{last}]setsar=1,format=yuv420p[v]")
     cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-t", f"{dur:.3f}", "-r", str(FPS),
@@ -249,16 +294,17 @@ def main():
         dur = max(float(seg.get("dur") or 0), rel + 0.35, 2.0)
         for r0, d, wav, ln in items:
             timeline.append({"seg": i, "start": round(t + r0, 3), "end": round(t + r0 + d, 3), "wav": str(wav),
-                             "ja": ln["ja"], "ko": ln["ko"], "en": ln["en"]})
-        seg_plan.append((seg, t, dur))
+                             "ja": ln["ja"], "ko": ln["ko"], "en": ln["en"], "focus": ln.get("focus") or "all"})
+        seg_plan.append((seg, t, dur, focus_intervals(items, dur)))
         print(f"  구간 {i:02d} {seg['type']:<6} {t:6.2f}s ~ {t + dur:6.2f}s")
         t += dur
     total = round(t, 3)
+    check_focus(seg_plan)
 
     # 2) 구간 영상 → 이어 붙이기
     ev, listing = [], []
-    for i, (seg, t0, dur) in enumerate(seg_plan):
-        path, cells, panels = render_segment(seg, i, dur, ep, a, work)
+    for i, (seg, t0, dur, intervals) in enumerate(seg_plan):
+        path, cells, panels = render_segment(seg, i, dur, ep, a, work, intervals)
         listing.append(f"file '{path.resolve()}'")
         t1 = t0 + dur
         if seg.get("heading"):
@@ -268,6 +314,12 @@ def main():
             name = s.get("label") or f"{p['src']} · {s.get('channel', '')}"
             tag = "" if s.get("license") == "own" else "  CC BY" if s.get("license", "").startswith("CC") else ""
             ev.append(f"Dialogue: 4,{ts_ass(t0)},{ts_ass(t1)},Label,,0,0,0,,{{\\pos({x + 14},{y + 12})}}{ass_escape(name)}{tag}")
+            if len(panels) > 1:  # 내레이션 대상 패널에 노란 테두리
+                for s0, s1, f in intervals:
+                    if f is not None and p["src"] in f:
+                        ev.append(f"Dialogue: 3,{ts_ass(t0 + s0)},{ts_ass(t0 + s1)},Box,,0,0,0,,"
+                                  f"{{\\an7\\pos({x + 5},{y + 5})\\p1\\1a&HFF&\\3c&H00D7FF&\\bord5}}"
+                                  f"m 0 0 l {cw - 10} 0 {cw - 10} {ch - 10} 0 {ch - 10}{{\\p0}}")
         if seg["type"] == "card":
             ev += card_events(seg, t0, t1, a.text_lang)
     (work / "list.txt").write_text("\n".join(listing) + "\n", encoding="utf-8")

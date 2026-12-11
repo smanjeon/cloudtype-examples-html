@@ -51,9 +51,9 @@
     {
       "type": "split",
       "heading": {
-        "ko": "완성 비교",
-        "en": "Finished dishes",
-        "ja": "完成比較"
+        "ko": "완성 비교 (1/2)",
+        "en": "Finished dishes (1/2)",
+        "ja": "完成比較 (1/2)"
       },
       "panels": [
         {
@@ -65,15 +65,11 @@
           "src": "B",
           "start": null,
           "speed": 1.5
-        },
-        {
-          "src": "C",
-          "start": null,
-          "speed": 1.5
         }
       ],
       "lines": [
         {
+          "focus": "all",
           "ja": "同じ豆腐のテンジャンチゲでも、作り方は人それぞれ。3つのレシピを比べてみました。",
           "ko": "같은 두부 된장찌개라도 만드는 법은 제각각. 3가지 레시피를 비교해 봤어요.",
           "en": "Same tofu doenjang jjigae, different methods. We compared 3 recipes."
@@ -83,9 +79,31 @@
     {
       "type": "split",
       "heading": {
-        "ko": "1. 육수",
-        "en": "1. Broth",
-        "ja": "1. だし"
+        "ko": "완성 비교 (2/2)",
+        "en": "Finished dishes (2/2)",
+        "ja": "完成比較 (2/2)"
+      },
+      "panels": [
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [],
+      "dur": 2.5
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "1. 육수 (1/2)",
+        "en": "1. Broth (1/2)",
+        "ja": "1. だし (1/2)"
       },
       "panels": [
         {
@@ -97,59 +115,69 @@
           "src": "B",
           "start": null,
           "speed": 1.5
-        },
-        {
-          "src": "C",
-          "start": null,
-          "speed": 1.5
         }
       ],
       "lines": [
         {
-          "ja": "TODO（日本語）: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)",
-          "ko": "TODO: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)",
-          "en": "TODO: 레시피별 육수 차이 (예: A는 멸치, B는 쌀뜨물)"
+          "focus": "A",
+          "ja": "TODO（日本語）: A 레시피의 육수",
+          "ko": "TODO: A 레시피의 육수",
+          "en": "TODO: A 레시피의 육수"
+        },
+        {
+          "focus": "B",
+          "ja": "TODO（日本語）: B 레시피의 육수",
+          "ko": "TODO: B 레시피의 육수",
+          "en": "TODO: B 레시피의 육수"
+        },
+        {
+          "focus": "all",
+          "ja": "TODO（日本語）: A·B 나란히 비교 (육수의 차이 한 줄)",
+          "ko": "TODO: A·B 나란히 비교 (육수의 차이 한 줄)",
+          "en": "TODO: A·B 나란히 비교 (육수의 차이 한 줄)"
         }
       ]
     },
     {
       "type": "split",
       "heading": {
-        "ko": "2. 된장 풀기",
-        "en": "2. Adding the paste",
-        "ja": "2. 味噌を溶く"
+        "ko": "1. 육수 (2/2)",
+        "en": "1. Broth (2/2)",
+        "ja": "1. だし (2/2)"
       },
       "panels": [
         {
-          "src": "A",
-          "start": null,
-          "speed": 1.5
-        },
-        {
-          "src": "B",
-          "start": null,
-          "speed": 1.5
-        },
-        {
           "src": "C",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "A",
           "start": null,
           "speed": 1.5
         }
       ],
       "lines": [
         {
-          "ja": "TODO（日本語）: 된장 양·넣는 시점·고추장 추가 여부 차이",
-          "ko": "TODO: 된장 양·넣는 시점·고추장 추가 여부 차이",
-          "en": "TODO: 된장 양·넣는 시점·고추장 추가 여부 차이"
+          "focus": "C",
+          "ja": "TODO（日本語）: C 레시피의 육수",
+          "ko": "TODO: C 레시피의 육수",
+          "en": "TODO: C 레시피의 육수"
+        },
+        {
+          "focus": "all",
+          "ja": "TODO（日本語）: C·A 나란히 비교 (육수의 차이 한 줄)",
+          "ko": "TODO: C·A 나란히 비교 (육수의 차이 한 줄)",
+          "en": "TODO: C·A 나란히 비교 (육수의 차이 한 줄)"
         }
       ]
     },
     {
       "type": "split",
       "heading": {
-        "ko": "3. 두부 넣기",
-        "en": "3. Adding the tofu",
-        "ja": "3. 豆腐を入れる"
+        "ko": "2. 된장 풀기 (1/2)",
+        "en": "2. Adding the paste (1/2)",
+        "ja": "2. 味噌を溶く (1/2)"
       },
       "panels": [
         {
@@ -161,18 +189,134 @@
           "src": "B",
           "start": null,
           "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "focus": "A",
+          "ja": "TODO（日本語）: A 레시피의 된장 양·넣는 시점",
+          "ko": "TODO: A 레시피의 된장 양·넣는 시점",
+          "en": "TODO: A 레시피의 된장 양·넣는 시점"
         },
         {
+          "focus": "B",
+          "ja": "TODO（日本語）: B 레시피의 된장 양·넣는 시점",
+          "ko": "TODO: B 레시피의 된장 양·넣는 시점",
+          "en": "TODO: B 레시피의 된장 양·넣는 시점"
+        },
+        {
+          "focus": "all",
+          "ja": "TODO（日本語）: A·B 나란히 비교 (된장 양·넣는 시점의 차이 한 줄)",
+          "ko": "TODO: A·B 나란히 비교 (된장 양·넣는 시점의 차이 한 줄)",
+          "en": "TODO: A·B 나란히 비교 (된장 양·넣는 시점의 차이 한 줄)"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "2. 된장 풀기 (2/2)",
+        "en": "2. Adding the paste (2/2)",
+        "ja": "2. 味噌を溶く (2/2)"
+      },
+      "panels": [
+        {
           "src": "C",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "A",
           "start": null,
           "speed": 1.5
         }
       ],
       "lines": [
         {
-          "ja": "TODO（日本語）: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이",
-          "ko": "TODO: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이",
-          "en": "TODO: 주재료를 넣는 순서·볶는지 여부·익히는 시간 차이"
+          "focus": "C",
+          "ja": "TODO（日本語）: C 레시피의 된장 양·넣는 시점",
+          "ko": "TODO: C 레시피의 된장 양·넣는 시점",
+          "en": "TODO: C 레시피의 된장 양·넣는 시점"
+        },
+        {
+          "focus": "all",
+          "ja": "TODO（日本語）: C·A 나란히 비교 (된장 양·넣는 시점의 차이 한 줄)",
+          "ko": "TODO: C·A 나란히 비교 (된장 양·넣는 시점의 차이 한 줄)",
+          "en": "TODO: C·A 나란히 비교 (된장 양·넣는 시점의 차이 한 줄)"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "3. 두부 넣기 (1/2)",
+        "en": "3. Adding the tofu (1/2)",
+        "ja": "3. 豆腐を入れる (1/2)"
+      },
+      "panels": [
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "B",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "focus": "A",
+          "ja": "TODO（日本語）: A 레시피의 두부 넣는 순서·익히는 시간",
+          "ko": "TODO: A 레시피의 두부 넣는 순서·익히는 시간",
+          "en": "TODO: A 레시피의 두부 넣는 순서·익히는 시간"
+        },
+        {
+          "focus": "B",
+          "ja": "TODO（日本語）: B 레시피의 두부 넣는 순서·익히는 시간",
+          "ko": "TODO: B 레시피의 두부 넣는 순서·익히는 시간",
+          "en": "TODO: B 레시피의 두부 넣는 순서·익히는 시간"
+        },
+        {
+          "focus": "all",
+          "ja": "TODO（日本語）: A·B 나란히 비교 (두부 넣는 순서·익히는 시간의 차이 한 줄)",
+          "ko": "TODO: A·B 나란히 비교 (두부 넣는 순서·익히는 시간의 차이 한 줄)",
+          "en": "TODO: A·B 나란히 비교 (두부 넣는 순서·익히는 시간의 차이 한 줄)"
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "3. 두부 넣기 (2/2)",
+        "en": "3. Adding the tofu (2/2)",
+        "ja": "3. 豆腐を入れる (2/2)"
+      },
+      "panels": [
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [
+        {
+          "focus": "C",
+          "ja": "TODO（日本語）: C 레시피의 두부 넣는 순서·익히는 시간",
+          "ko": "TODO: C 레시피의 두부 넣는 순서·익히는 시간",
+          "en": "TODO: C 레시피의 두부 넣는 순서·익히는 시간"
+        },
+        {
+          "focus": "all",
+          "ja": "TODO（日本語）: C·A 나란히 비교 (두부 넣는 순서·익히는 시간의 차이 한 줄)",
+          "ko": "TODO: C·A 나란히 비교 (두부 넣는 순서·익히는 시간의 차이 한 줄)",
+          "en": "TODO: C·A 나란히 비교 (두부 넣는 순서·익히는 시간의 차이 한 줄)"
         }
       ]
     },
@@ -253,18 +397,18 @@
       },
       "lines": [
         {
-          "ja": "TODO（日本語）: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지",
-          "ko": "TODO: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지",
-          "en": "TODO: 비교 결과 한 줄 정리 + 어떤 상황에 어떤 레시피가 좋은지"
+          "ja": "TODO（日本語）: 이 표에서 짚을 차이 + 어떤 상황에 어떤 레시피가 좋은지",
+          "ko": "TODO: 이 표에서 짚을 차이 + 어떤 상황에 어떤 레시피가 좋은지",
+          "en": "TODO: 이 표에서 짚을 차이 + 어떤 상황에 어떤 레시피가 좋은지"
         }
       ]
     },
     {
       "type": "split",
       "heading": {
-        "ko": "어떤 걸 만들어 볼까요?",
-        "en": "Which one will you make?",
-        "ja": "どれを作る？"
+        "ko": "어떤 걸 만들어 볼까요? (1/2)",
+        "en": "Which one will you make? (1/2)",
+        "ja": "どれを作る？ (1/2)"
       },
       "panels": [
         {
@@ -276,20 +420,38 @@
           "src": "B",
           "start": null,
           "speed": 1.5
-        },
-        {
-          "src": "C",
-          "start": null,
-          "speed": 1.5
         }
       ],
       "lines": [
         {
+          "focus": "all",
           "ja": "あなたならどれを作りますか？コメントで教えてください。",
           "ko": "여러분은 어떤 레시피로 만들어 볼래요? 댓글로 알려 주세요.",
           "en": "Which one would you make? Tell us in the comments."
         }
       ]
+    },
+    {
+      "type": "split",
+      "heading": {
+        "ko": "어떤 걸 만들어 볼까요? (2/2)",
+        "en": "Which one will you make? (2/2)",
+        "ja": "どれを作る？ (2/2)"
+      },
+      "panels": [
+        {
+          "src": "C",
+          "start": null,
+          "speed": 1.5
+        },
+        {
+          "src": "A",
+          "start": null,
+          "speed": 1.5
+        }
+      ],
+      "lines": [],
+      "dur": 2.5
     }
   ]
 }

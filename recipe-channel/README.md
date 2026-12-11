@@ -65,6 +65,9 @@ python pipeline/new_compare_episode.py series/doenjang/variants.json tofu  # 초
 python pipeline/build_compare.py series/doenjang/episodes/dj_tofu.json --tts voicevox --voice 3
 python pipeline/build_compare.py <에피소드.json> --allow-missing         # 영상 없이 레이아웃만 확인
 ```
+- 한 화면 2개(상하·좌우)씩, 레시피가 많으면 A|B → C|D → … 순서로 넘어갑니다.
+- 설명 중인 레시피만 컬러와 노란 테두리, 나머지는 흑백입니다(대사의 `focus`). 두 레시피를 함께 컬러로 보는 비교 장면(`focus: "all"`)이 없으면 렌더링이 거부됩니다.
+
 자세한 순서와 체크리스트는 `docs/04_doenjang_series.md`를 보세요.
 
 ## 대본 타이밍 맞추기
